@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "LMs",
   "private": true,
   "scripts": {
     "build": "turbo run build",
