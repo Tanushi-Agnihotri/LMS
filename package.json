@@ -1,4 +1,9 @@
 {
+  "dependencies": {
+    "@nestjs/mapped-types": "*",
+    "jose": "^6.1.2",
+    "zod": "^4.1.13"
+  },
   "name": "LMs",
   "private": true,
   "scripts": {
